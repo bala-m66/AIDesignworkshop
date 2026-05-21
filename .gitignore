@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+*.swp
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Claude Code & MCP local state
+.claude/
+.playwright-mcp/
+
+# Test artifacts
+poster-*-check.png
